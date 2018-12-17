@@ -1,0 +1,6 @@
+-Logging
+-Imaging Settings
+-Inconsistency (Storage and Deletion)
+-GUI
+-containerization
+-updating remotely and/or automatically 
